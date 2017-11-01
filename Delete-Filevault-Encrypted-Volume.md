@@ -2,7 +2,6 @@ Important commandline tutorial found [here](http://www.peachpit.com/articles/art
 
 `diskutil cs list`
 
-![Screenshot from Rich Trouton](javascript:popUp('/content/images/art_trouton1_filevault2/elementLinks/trouton1_fig24_alt.jpg'))
 
 `diskutil cs delete UUID_here`
 
