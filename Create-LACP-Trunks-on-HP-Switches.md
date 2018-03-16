@@ -7,6 +7,8 @@ Now that we are enjoying excellent tea, lets get to the process of setting up LA
 [How you can set up LACP](https://community.hpe.com/t5/ProCurve-ProVision-Based/Procurve-2810-24g-trunking-lacp-setup-for-newbie/td-p/5899089)
 
 Some examples:
-to create lacp on ports 21 - 24 you need to do on the cli: 
+to create lacp on ports 21 - 24 you need to type the following at an enabled ssh session: 
 `interface 21-24 lacp active`
 Ensure that these ports are not connected yet.  If they are already cabled, you can disable the ports temporarily
+
+
