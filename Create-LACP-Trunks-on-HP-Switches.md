@@ -2,4 +2,7 @@ Good tea may be required prior to proceeding.
 
 
 ***
-Now that we are enjoying excellent tea, lets get to the process of setting up LACP Trunks on HP Switches.  The switches I'm currently using are HP E3800 L3 switches.
+Now that we are enjoying excellent tea, lets get to the process of setting up LACP Trunks on HP Switches.  The switches I'm currently using are HP E3800 L3 switches.  There is an excellent thread with some tutorials at found at the following page:
+
+[How you can set up LACP](https://community.hpe.com/t5/ProCurve-ProVision-Based/Procurve-2810-24g-trunking-lacp-setup-for-newbie/td-p/5899089)
+
