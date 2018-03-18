@@ -28,3 +28,8 @@ This will tag vlan 2 on trk1.
 To shut or disable a port:
 
 `CWAA Core Switch(eth-Trk1)# interface ethernet 13 disable`
+
+To test your configured port or trunk, the following command provides visual real time feedback:
+
+`HP-3800-ELEM-HALL# show interface display`
+
