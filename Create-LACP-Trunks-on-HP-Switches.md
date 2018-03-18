@@ -25,4 +25,6 @@ To assign trunks to vlans:
 
 This will tag vlan 2 on trk1.
 
+To shut or disable a port:
 
+`CWAA Core Switch(eth-Trk1)# interface ethernet 13 disable`
