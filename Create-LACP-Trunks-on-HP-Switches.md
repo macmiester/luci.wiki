@@ -18,3 +18,11 @@ To create a trunk on 1 or multiple ports:
 To delete a trunk on 1 or multiple ports:
 
 `HP E3800-24G-2SFP+ Switch(config)# no trunk ethernet 1-4`
+
+To assign trunks to vlans:
+
+`CWAA Core Switch(eth-Trk1)# vlan 2 tagged trk1`
+
+This will tag vlan 2 on trk1.
+
+
