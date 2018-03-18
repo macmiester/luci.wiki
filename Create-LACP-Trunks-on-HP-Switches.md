@@ -12,7 +12,9 @@ to create lacp on ports 21 - 24 you need to type the following at an enabled ssh
 Ensure that these ports are not connected yet.  If they are already cabled, you can disable the ports temporarily
 
 To create a trunk on 1 or multiple ports:
+
 `HP E3800-24G-2SFP+ Switch(config)# trunk ethernet 19-22 trk1 trunk`
 
 To delete a trunk on 1 or multiple ports:
+
 `HP E3800-24G-2SFP+ Switch(config)# no trunk ethernet 1-4`
